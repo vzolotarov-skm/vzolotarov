@@ -92,8 +92,8 @@
 ## Файли проекту
 
 - [Ноутбук дослідження](access_gap.ipynb)
-- [Інтерактивна мапа Нью-Йорка](https://vzolotarov-skm.github.io/vzolotarov/nyc_access_map.html)](https://vzolotarov-skm.github.io/vzolotarov/output/nyc_access_map.html)
-- [HTML-файл мапи](nyc_access_map.html)
+- [Інтерактивна мапа Нью-Йорка](https://vzolotarov-skm.github.io/vzolotarov/output/nyc_access_map.html)
+- [HTML-файл мапи](output/nyc_access_map.html)
 - [Відкрити проект у Google Colab](https://colab.research.google.com/github/vzolotarov-skm/vzolotarov/blob/main/access_gap.ipynb)
   
 ## Обмеження дослідження
