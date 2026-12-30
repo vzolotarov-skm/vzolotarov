@@ -89,12 +89,12 @@
 Найвища доступність метро спостерігається
 в Manhattan, найнижча — у Staten Island.
 
-## Файли проекту
+### Файли проєкту
 
 - [Ноутбук дослідження](access_gap.ipynb)
 - [Інтерактивна мапа Нью-Йорка](https://vzolotarov-skm.github.io/vzolotarov/output/nyc_access_map.html)
 - [HTML-файл мапи](output/nyc_access_map.html)
-- [Відкрити проект у Google Colab](https://colab.research.google.com/github/vzolotarov-skm/vzolotarov/blob/main/access_gap.ipynb)
+- [Відкрити проєкт у Google Colab](https://colab.research.google.com/github/vzolotarov-skm/vzolotarov/blob/main/access_gap.ipynb)
   
 ## Обмеження дослідження
 
